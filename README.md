@@ -27,6 +27,9 @@
 | `init_boot.img` | 初始启动镜像，可用于修补或启动操作 | lolinet |
 | `kernelsu_next_patched_20260904_064103.img` | KernelSU Next 修补后的内核镜像，用于 Root | Custom |
 | `KernelSU_Next_v3.3.0-spoofed_33214-release.apk` | KernelSU Next 管理器，管理 Root 授权 | GitHub (KernelSU-Next) |
+| `BootloaderSpoofer-v1.0.0.apk` | 伪装Bootloader状态 | GitHub (takattowo) |
+| `HideMyDevice-1.2.0-release.apk` | 伪装设备信息，包括设备ID、型号、SIM、网络、区域、代理等 | GitHub (imkamaran) |
+| `HMA-V3.8.3.r520.9605640-release.apk `| 隐藏apk列表 | GitHub (Dr-TSNG) |
 | `AdAway-6.1.4-20241027.apk` | 广告拦截工具，通过修改 hosts 实现全局去广告 | GitHub (AdAway) |
 | `BCR-3.8-release.zip` | BCR 通话录音模块 | GitHub (chenxiaolong) |
 | `MT2.26.8.apk` | MT 管理器，APK 编辑和文件管理神器 | MT |
@@ -37,6 +40,7 @@
 | `com.motorola.cn.deskclock_8.0.000.0007.apk` | 摩托罗拉时钟 | APKMirror |
 | `com.motorola.journal_36.00.60.16.0.apk` | 摩托罗拉日记 / 笔记 | APKMirror |
 | `com.motorola.stylus_36.00.05.32.1.apk` | 摩托罗拉手写笔相关应用 | APKMirror |
+| `Copy-to-SIM-Card_2.36.apk` | 手机联系人导出到SIM卡 | Google Play |
 | `李跳跳2.2正式版.apk` | 李跳跳，自动跳过 App 开屏广告 | GitHub (eddlez) |
 
 ---
