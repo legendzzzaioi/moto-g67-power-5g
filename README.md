@@ -57,12 +57,12 @@
 | 模块名称 | 说明 | 来源 |
 |---|---|---|
 | `BCR-3.8-release.zip` | 通话录音 | GitHub（chenxiaolong） |
-| `bindhosts` | hosts 绑定，配合 AdAway 使用 | Repo |
 | `OverlayFS MetaModule` | OverlayFS 文件系统支持 | Repo |
 | `SUSFS-FOR-KERNELSU` | SUSFS 文件系统模块 | Repo |
 | `Vector` | LSP 模块框架 | Repo |
 | `NeoZygisk` | Zygisk 运行环境 | Repo |
 | `HMA-OSS Zygisk` | 应用隐藏模块 | Repo |
+| `Re-Malwack` | 广告屏蔽模块 | Repo |
 
 ### 3. Vector（LSP）模块
 
@@ -76,15 +76,14 @@
 
 | 文件名 | 说明 | 来源 |
 |---|---|---|
-| `AdAway-6.1.4-20241027.apk` | 广告拦截 | GitHub（AdAway） |
-| `MT2.26.8.apk` | MT 管理器 | MT |
-| `cmfa-2.11.33-meta-universal-release.apk` | Clash Meta 代理客户端 | GitHub（MetaCubeX） |
 | `com.motorola.cn.compass_06.0.0.45.0.apk` | Motorola 指南针 | APKMirror |
 | `com.motorola.cn.deskclock_8.0.000.0007.apk` | Motorola 时钟 | APKMirror |
 | `com.motorola.journal_36.00.60.16.0.apk` | Motorola 日记 | APKMirror |
 | `com.motorola.stylus_36.00.05.32.1.apk` | Motorola 手写笔应用 | APKMirror |
 | `Copy-to-SIM-Card_2.36.apk` | 联系人导出至 SIM 卡 | Google Play |
+| `MT2.26.8.apk` | MT 管理器 | MT |
 | `李跳跳2.2正式版.apk` | 自动跳过应用开屏广告 | GitHub（eddlez） |
+| `cmfa-2.11.33-meta-universal-release.apk` | Clash Meta 代理客户端 | GitHub（MetaCubeX） |
 
 ---
 
