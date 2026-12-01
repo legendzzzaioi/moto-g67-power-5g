@@ -11,6 +11,9 @@
 - **官方固件**：[PORTOV_RETAIL](https://mirrors.lolinet.com/firmware/lenomola/2025/portov/official/RETAIL/)  
   来源：`lolinet` 镜像站
 
+- **刷机工具**：[TinyFastbootScript](https://mirrors.lolinet.com/software/windows/TinyFastbootScript/)  
+  来源：`lolinet` 镜像站
+
 > 刷机仅支持升级，降级可能变砖。
 
 ---
