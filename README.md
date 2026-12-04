@@ -65,6 +65,7 @@
 | `Re-Malwack` | 广告屏蔽模块 | Repo |
 | `Tricky-Store-OSS-v3.1.0-172-41383f5-Release.zip` | Bootloader 状态伪装模块 | GitHub（beakthoven） |
 | `Tricky Addon` | Bootloader 状态伪装 UI | Repo |
+| `sim-country-spoofer-v1.1.zip` | SIM 国家码伪装 | GitHub（ffhmfd） |
 
 ### 3. Vector（LSP）模块
 
