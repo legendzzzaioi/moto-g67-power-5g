@@ -63,12 +63,13 @@
 | `NeoZygisk` | Zygisk 运行环境 | Repo |
 | `HMA-OSS Zygisk` | 应用隐藏模块 | Repo |
 | `Re-Malwack` | 广告屏蔽模块 | Repo |
+| `Tricky-Store-OSS-v3.1.0-172-41383f5-Release.zip` | Bootloader 状态伪装模块 | GitHub（beakthoven） |
+| `Tricky Addon` | Bootloader 状态伪装 UI | Repo |
 
 ### 3. Vector（LSP）模块
 
 | 模块名称 | 说明 | 来源 |
 |---|---|---|
-| `Bootloader Spoofer` | Bootloader 状态伪装 | Repo |
 | `Hide My Device` | 设备信息伪装 | Repo |
 | `RVX Spotify` | Spotify ReVanced 扩展 | Repo |
 
@@ -84,6 +85,7 @@
 | `MT2.26.8.apk` | MT 管理器 | MT |
 | `李跳跳2.2正式版.apk` | 自动跳过应用开屏广告 | GitHub（eddlez） |
 | `cmfa-2.11.33-meta-universal-release.apk` | Clash Meta 代理客户端 | GitHub（MetaCubeX） |
+| `KeyAttestation-v1.8.4.apk` | 验证密钥可信性 | GitHub（vvb2060） |
 
 ---
 
